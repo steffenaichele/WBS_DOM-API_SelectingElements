@@ -11,7 +11,7 @@ header.style.backgroundColor = "#b5651d";
 headline.style.fontSize = "3rem";
 navLinks.forEach((link) => link.style.color = "#faf0e6");
 
-const heroContainer = document.getElementsByClassName("hero-content")[0];
+const heroContent = document.querySelector(".hero-content");
 const openingTimes = document.createElement("p");
 openingTimes.innerText = "Open daily from 7 AM to 9 PM.";
-heroContainer.appendChild(openingTimes);
+heroContent.appendChild(openingTimes);
