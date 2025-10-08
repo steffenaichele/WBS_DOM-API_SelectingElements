@@ -1,12 +1,13 @@
 const headline = document.querySelector(".hero-content h1");
-const navLinks = document.querySelectorAll(".nav-item a");
+const navLinks = document.querySelectorAll(".nav-list a");
 const button = document.getElementsByClassName("btn")[0];
 
 console.log(headline);
 console.log(navLinks);
 console.log(button);
 
-document.getElementsByClassName("header")[0].style.backgroundColor = "#b5651d";
+const header = document. querySelector(".header");
+header.style.backgroundColor = "#b5651d";
 headline.style.fontSize = "3rem";
 navLinks.forEach((link) => {
 	link.style.color = "#faf0e6";
